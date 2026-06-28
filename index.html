@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h1>Weather Dashboard</h1>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name (e.g., Tokyo)..." autocomplete="off">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div id="loading-spinner" class="spinner hidden"></div>
+        <div id="error-message" class="error-box hidden"></div>
+
+        <div id="weather-dashboard" class="weather-content hidden">
+            <div class="main-info">
+                <h2 id="location-name">City, Country</h2>
+                <img id="weather-icon" src="" alt="Weather Icon">
+                <div id="temperature" class="temp-display">--°C</div>
+                <div id="weather-description">Clear Sky</div>
+            </div>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <span class="label">Humidity</span>
+                    <span id="humidity-val" class="value">--%</span>
+                </div>
+                <div class="metric-card">
+                    <span class="label">Wind Speed</span>
+                    <span id="wind-val" class="value">-- m/s</span>
+                </div>
+                <div class="metric-card">
+                    <span class="label">Pressure</span>
+                    <span id="pressure-val" class="value">-- hPa</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
